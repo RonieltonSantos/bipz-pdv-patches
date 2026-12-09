@@ -1,26 +1,26 @@
 {
   "schema": 1,
-  "version": "1.0.44-p2",
+  "version": "1.0.44-p3",
   "minAppVersion": "1.0.44",
   "title": "Correção da lista de produtos",
   "description": "Mantém a tabela de produtos no layout padrão e permite rolagem horizontal dentro dela quando necessário.",
-  "createdAt": "2026-12-09T02:24:38.067Z",
+  "createdAt": "2026-12-09T02:28:02.176Z",
   "restartRequired": false,
   "package": {
-    "url": "https://github.com/RonieltonSantos/bipz-pdv-patches/releases/download/1.0.44-p2/bipz-patch-1.0.44-p2.zip",
-    "sha256": "0da80639db28f67ad98d500ba9a7d481aea369c539484c09bdbff47ad113f828",
-    "size": 66824
+    "url": "https://github.com/RonieltonSantos/bipz-pdv-patches/releases/download/1.0.44-p3/bipz-patch-1.0.44-p3.zip",
+    "sha256": "49253595334344c2d0cc5139b9a506c5082f0a2af5977bfc0a04e3f66cfea768",
+    "size": 66816
   },
   "files": [
     {
       "path": "pages/produtos.php",
-      "sha256": "bec7f6b9c0f85f183e6edd0f33d8fb7cce136a8b05f66b6fca903164135f013b",
-      "size": 329283
+      "sha256": "18c7c08b880080be2667dc638602504261ad6946a3a1ac5775c3ea51ad444e22",
+      "size": 329102
     },
     {
       "path": "pages/produtos/assets/produtos.css",
-      "sha256": "dfdb16a395c334c8f9d26ade2efd9cd9ef52eb02d7b31d3cae717eff3a50c1ff",
-      "size": 17550
+      "sha256": "da79488b2fb23fce7648468257f68b51ae8a9603db32e3980fed78fb910b06c5",
+      "size": 17666
     }
   ]
 }

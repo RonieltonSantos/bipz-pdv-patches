@@ -1,26 +1,31 @@
 {
   "schema": 1,
-  "version": "1.0.40-p1",
-  "minAppVersion": "1.0.40",
-  "title": "Correções no PDV e cadastro de produtos",
-  "description": "Evita duplicidade na leitura de códigos de barras no PDV e normaliza para 1 a conversão de estoque de produtos unitários.",
-  "createdAt": "2026-10-28T23:38:15.311Z",
+  "version": "1.0.44-p1",
+  "minAppVersion": "1.0.44",
+  "title": "Ajustes nas telas de NFC-e e produtos",
+  "description": "Reduz as atualizações da tela de NFC-e Pendentes e adapta a lista de produtos a espaços menores.",
+  "createdAt": "2026-12-09T02:19:28.522Z",
   "restartRequired": false,
   "package": {
-    "url": "https://github.com/RonieltonSantos/bipz-pdv-patches/releases/download/1.0.40-p1/bipz-patch-1.0.40-p1.zip",
-    "sha256": "8aeb3396c110e3da975cf6f64df9db924253df2a354ba4335cb0a496bb555c20",
-    "size": 131204
+    "url": "https://github.com/RonieltonSantos/bipz-pdv-patches/releases/download/1.0.44-p1/bipz-patch-1.0.44-p1.zip",
+    "sha256": "bc81c79f5a67a342fea0fee9f44a0ae28f7801ac0cb5f15389850b55dea32cc4",
+    "size": 79639
   },
   "files": [
     {
-      "path": "pdv_full.php",
-      "sha256": "8582f218eadd34514f7b24b40447f4743cfdccd70b9b5bcd25622caf115858b0",
-      "size": 315080
+      "path": "pages/nfce_pendentes.php",
+      "sha256": "aa340653f806e6d1322f759c3f21f8d73fd5b5987087347ee9f5673c3e4cee6f",
+      "size": 58022
     },
     {
       "path": "pages/produtos.php",
-      "sha256": "9e770006170401615283519bbb05b0c09ea4e48666154984154d1e78da21d332",
-      "size": 324708
+      "sha256": "3f93ec3013c7f859d9686a8d428c98392e5cfba5bdf767e395b969c88f164bba",
+      "size": 329282
+    },
+    {
+      "path": "pages/produtos/assets/produtos.css",
+      "sha256": "034750637c4806cfd625c48ba83ff94a1bf72cb45b915261353ab96ff1edf997",
+      "size": 17384
     }
   ]
 }

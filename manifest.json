@@ -1,31 +1,26 @@
 {
   "schema": 1,
-  "version": "1.0.44-p1",
+  "version": "1.0.44-p2",
   "minAppVersion": "1.0.44",
-  "title": "Ajustes nas telas de NFC-e e produtos",
-  "description": "Reduz as atualizações da tela de NFC-e Pendentes e adapta a lista de produtos a espaços menores.",
-  "createdAt": "2026-12-09T02:19:28.522Z",
+  "title": "Correção da lista de produtos",
+  "description": "Mantém a tabela de produtos no layout padrão e permite rolagem horizontal dentro dela quando necessário.",
+  "createdAt": "2026-12-09T02:24:38.067Z",
   "restartRequired": false,
   "package": {
-    "url": "https://github.com/RonieltonSantos/bipz-pdv-patches/releases/download/1.0.44-p1/bipz-patch-1.0.44-p1.zip",
-    "sha256": "bc81c79f5a67a342fea0fee9f44a0ae28f7801ac0cb5f15389850b55dea32cc4",
-    "size": 79639
+    "url": "https://github.com/RonieltonSantos/bipz-pdv-patches/releases/download/1.0.44-p2/bipz-patch-1.0.44-p2.zip",
+    "sha256": "0da80639db28f67ad98d500ba9a7d481aea369c539484c09bdbff47ad113f828",
+    "size": 66824
   },
   "files": [
     {
-      "path": "pages/nfce_pendentes.php",
-      "sha256": "aa340653f806e6d1322f759c3f21f8d73fd5b5987087347ee9f5673c3e4cee6f",
-      "size": 58022
-    },
-    {
       "path": "pages/produtos.php",
-      "sha256": "3f93ec3013c7f859d9686a8d428c98392e5cfba5bdf767e395b969c88f164bba",
-      "size": 329282
+      "sha256": "bec7f6b9c0f85f183e6edd0f33d8fb7cce136a8b05f66b6fca903164135f013b",
+      "size": 329283
     },
     {
       "path": "pages/produtos/assets/produtos.css",
-      "sha256": "034750637c4806cfd625c48ba83ff94a1bf72cb45b915261353ab96ff1edf997",
-      "size": 17384
+      "sha256": "dfdb16a395c334c8f9d26ade2efd9cd9ef52eb02d7b31d3cae717eff3a50c1ff",
+      "size": 17550
     }
   ]
 }

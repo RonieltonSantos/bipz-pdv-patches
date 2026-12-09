@@ -1,26 +1,26 @@
 {
   "schema": 1,
-  "version": "1.0.44-p4",
+  "version": "1.0.44-p5",
   "minAppVersion": "1.0.44",
-  "title": "Ajuste da lista de produtos",
-  "description": "Remove a coluna Fornecedor da lista e libera espaço para os botões de ações.",
-  "createdAt": "2026-12-09T02:41:11.517Z",
+  "title": "Correções na tela de produtos",
+  "description": "Mantém a lista de produtos ajustada e corrige a posição do formulário de edição.",
+  "createdAt": "2026-12-09T02:44:54.255Z",
   "restartRequired": false,
   "package": {
-    "url": "https://github.com/RonieltonSantos/bipz-pdv-patches/releases/download/1.0.44-p4/bipz-patch-1.0.44-p4.zip",
-    "sha256": "1e79629302f729b349dfa32049d4ae87196def4d8bd9148bb65dc9b575446adc",
-    "size": 66816
+    "url": "https://github.com/RonieltonSantos/bipz-pdv-patches/releases/download/1.0.44-p5/bipz-patch-1.0.44-p5.zip",
+    "sha256": "1eaf571e5f80e2a113bc82479ad12930e5fa46f39bd58863363b4113f2925473",
+    "size": 66804
   },
   "files": [
     {
       "path": "pages/produtos.php",
-      "sha256": "18c7c08b880080be2667dc638602504261ad6946a3a1ac5775c3ea51ad444e22",
-      "size": 329102
+      "sha256": "6fdaf4a47f2d17bc31429238f44c93e678dfd65394b072332577b8c9384a01f8",
+      "size": 329103
     },
     {
       "path": "pages/produtos/assets/produtos.css",
-      "sha256": "da79488b2fb23fce7648468257f68b51ae8a9603db32e3980fed78fb910b06c5",
-      "size": 17666
+      "sha256": "60d5a9c5f47c9780e4f6d308ccde4f708be1eec1b0fbb9686404a61f7777e0c9",
+      "size": 17627
     }
   ]
 }
